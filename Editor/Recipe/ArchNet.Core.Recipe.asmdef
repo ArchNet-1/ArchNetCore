@@ -1,0 +1,30 @@
+{
+    "name": "ArchNet.Core.Recipe",
+    "rootNamespace": "ArchNet.Core.Editor",
+    "references": [
+        "ArchNet.Core",
+        "ArchNet.Installer.Editor",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "Unity.TextMeshPro.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "ARCHNET_HUB"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.archnet.hub",
+            "expression": "2.0.0",
+            "define": "ARCHNET_HUB"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,28 @@
+{
+  "name": "com.archnet.core",
+  "version": "2.1.0",
+  "displayName": "ArchNet - Core",
+  "description": "The base every ArchNet service plugs into: a bootstrap that starts your services once and keeps them between scenes, Services.Get<T>(), an event bus, safe JSON files and UI panels with transitions.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "documentationUrl": "https://archnet-plateform.fr/#ArchNetCore",
+  "changelogUrl": "https://github.com/ArchNet-1/ArchNetCore/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/ArchNet-1/ArchNetCore/blob/main/LICENSE.md",
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
+  },
+  "keywords": [
+    "archnet",
+    "core",
+    "services",
+    "bootstrap",
+    "event bus",
+    "json",
+    "ui"
+  ],
+  "author": {
+    "name": "ArchNet",
+    "email": "archnetmodule@gmail.com",
+    "url": "https://archnet-plateform.fr"
+  }
+}
